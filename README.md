@@ -1,4 +1,4 @@
-# Microfinance bank – Backend Developer Technical Test (Java)
+# Microfinance bank
 
 A complete Spring Boot REST API for managing **Customers** and **Accounts** for a microfinance bank, following an N‑tier architecture (Controller → Service → Repository → Database). Includes Docker, Docker Compose, PostgreSQL, Swagger UI, and unit tests.
 
